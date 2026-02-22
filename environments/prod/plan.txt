@@ -1,0 +1,87 @@
+data.aws_eks_cluster.existing: Reading...
+aws_eks_cluster.main: Refreshing state... [id=quote-cluster]
+data.aws_eks_cluster.existing: Read complete after 0s [id=quote-cluster]
+data.aws_eks_cluster_auth.existing: Reading...
+data.aws_eks_cluster_auth.existing: Read complete after 0s [id=quote-cluster]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+-/+ destroy and then create replacement
+
+Terraform planned the following actions, but then encountered a problem:
+
+  # aws_eks_cluster.main must be replaced
+-/+ resource "aws_eks_cluster" "main" {
+      ~ arn                           = "arn:aws:eks:us-west-2:660622824083:cluster/quote-cluster" -> (known after apply)
+      ~ bootstrap_self_managed_addons = false -> true # forces replacement
+      ~ certificate_authority         = [
+          - {
+              - data = "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURCVENDQWUyZ0F3SUJBZ0lJUG4zWUt4U3BJMmt3RFFZSktvWklodmNOQVFFTEJRQXdGVEVUTUJFR0ExVUUKQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TmpBeU1qSXdNRE14TURsYUZ3MHpOakF5TWpBd01ETTJNRGxhTUJVeApFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLCkFvSUJBUURHcXNzK0Jud1JDRWFPSlAvcXpCUG50SEpSWTRSRWxOQ2tSalg4Q2huNm1uVmdXVkZXdi9DWlIzL0EKNXM1cWxKcURVMDFXdzB6d0pUUWRQYkpiSkQyb2dpd3NxQ2dTY3piNlkzL3VZRmV6WFY0NTlwSWJZdUpWRVJidApmUnB3T3hEdDg1cVV0Q3VkV2dlcjNzSDBzcWVvQ1lsOHoxL3BPTkZ5TnJPdVcrSmFXV2NPbW5SRk1lNm13MXNsCllUWFFNbkRHek5IWlRTRWk2NTRPcFR1YkRKM1AyRWdPWlBsR3JwRWoyaUZkYXF1eDFJcVZLcDVwUGhFOG9Yc3MKcUg5NmRIOXllR1hjUTZkVHNnUDd3L1Uxenl5bENMTERKQVNTelVqL2FaYitjNC9WOGgwcisxcko4cWRTZGtRVgp3U1ZJTmlFaVczSWs2WXZsVUh4dmdWa2NjOVV2QWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCL3dRRUF3SUNwREFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJTa3YvWG1MaGNiQWFjSXRiZTIyc2hWdWFYMUVqQVYKQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BMEdDU3FHU0liM0RRRUJDd1VBQTRJQkFRQytvZG5NZk5sdApKbStCVzJPS0tWTnkxbEY5My9wSERGNk05U2tvYzVqeG9nSW93eU8zU3NWd2t4c3diL0dPc1RLTkE4L0RHVVpUCk8vb1UraHlHdmpnanFMM1pmU2RBRTlLaE5Nd2hZUEl5c3ZjcGYwMUsyQmJVY2NWaVRlMXd3cWJoSlB6bHBmbkYKUkkrS0c4eWczVkJka0ZObU9oMGVrMkdJR2VtTlQyMVZNL3YrL3hsVVcvLzdWT2hKT0Q1c1RkQkdrbnd6a2NzQQpCMnlKN2ZZSXlEaHVNdit1OFg4QjM0eHFCam1YYXZoR0dOZ1Zmc24yTU9xYk5WQnNPZy9OYXhzMkVZdVEzbWN2CnQxS0pNWmVqcTlCZ29CNXRMRmoxNVI1ZWFHRktrTGZualNvUkRLemV3ZHo4SDdsY1pBTFllbnNJcGE3eEJCZjMKS1RKZTBSMEtXRE9aCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+            },
+        ] -> (known after apply)
+      + cluster_id                    = (known after apply)
+      ~ created_at                    = "2026-02-22T00:31:01Z" -> (known after apply)
+      - enabled_cluster_log_types     = [] -> null
+      ~ endpoint                      = "https://25ECBF6CC30BD941B22AF9EE42EAA589.sk1.us-west-2.eks.amazonaws.com" -> (known after apply)
+      ~ id                            = "quote-cluster" -> (known after apply)
+      ~ identity                      = [
+          - {
+              - oidc = [
+                  - {
+                      - issuer = "https://oidc.eks.us-west-2.amazonaws.com/id/25ECBF6CC30BD941B22AF9EE42EAA589"
+                    },
+                ]
+            },
+        ] -> (known after apply)
+        name                          = "quote-cluster"
+      ~ platform_version              = "eks.14" -> (known after apply)
+      ~ status                        = "ACTIVE" -> (known after apply)
+      - tags                          = {
+          - "Name"                                        = "eksctl-quote-cluster-cluster/ControlPlane"
+          - "alpha.eksctl.io/cluster-name"                = "quote-cluster"
+          - "alpha.eksctl.io/cluster-oidc-enabled"        = "true"
+          - "alpha.eksctl.io/eksctl-version"              = "0.223.0"
+          - "eksctl.cluster.k8s.io/v1alpha1/cluster-name" = "quote-cluster"
+        } -> null
+      ~ tags_all                      = {
+          - "Name"                                        = "eksctl-quote-cluster-cluster/ControlPlane"
+          - "alpha.eksctl.io/cluster-name"                = "quote-cluster"
+          - "alpha.eksctl.io/cluster-oidc-enabled"        = "true"
+          - "alpha.eksctl.io/eksctl-version"              = "0.223.0"
+          - "eksctl.cluster.k8s.io/v1alpha1/cluster-name" = "quote-cluster"
+        } -> (known after apply)
+        # (2 unchanged attributes hidden)
+
+      ~ access_config (known after apply)
+      - access_config {
+          - authentication_mode                         = "API_AND_CONFIG_MAP" -> null
+          - bootstrap_cluster_creator_admin_permissions = true -> null
+        }
+
+      ~ kubernetes_network_config (known after apply)
+      - kubernetes_network_config {
+          - ip_family         = "ipv4" -> null
+          - service_ipv4_cidr = "10.100.0.0/16" -> null
+            # (1 unchanged attribute hidden)
+
+          - elastic_load_balancing {
+              - enabled = false -> null
+            }
+        }
+
+      ~ upgrade_policy (known after apply)
+      - upgrade_policy {
+          - support_type = "EXTENDED" -> null
+        }
+
+      ~ vpc_config {
+          ~ cluster_security_group_id = "sg-08cc8c83b1a7fe394" -> (known after apply)
+          ~ public_access_cidrs       = [
+              - "0.0.0.0/0",
+            ] -> (known after apply)
+          ~ vpc_id                    = "vpc-09ffbc99c5e2fd062" -> (known after apply)
+            # (4 unchanged attributes hidden)
+        }
+    }
+
+Plan: 1 to add, 0 to change, 1 to destroy.
